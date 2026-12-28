@@ -2,7 +2,7 @@
 
 Public research data behind [The Solarpunk Orbit](https://maskys.com/solarpunk-map/), mapping the people, organizations, and money behind projects in clean energy, land and ocean restoration, food, housing, robotics, culture, and open science. Every connection links to a public source.
 
-**[Open an issue](https://github.com/MaskyS/solarpunk-map/issues/new)** · [Contribute a change](CONTRIBUTING.md) · [Download all CSVs](https://github.com/MaskyS/solarpunk-map/archive/refs/heads/main.zip)
+**[Open an issue](https://github.com/MaskyS/solarpunk-map/issues/new)** · [Contribute a change](CONTRIBUTING.md)
 
 ## Tables
 
